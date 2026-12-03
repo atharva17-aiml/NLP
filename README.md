@@ -1,7 +1,5 @@
 # NLP Text Analysis Projects
 
-A collection of beginner-friendly Natural Language Processing (NLP) projects built with Python and Jupyter/Google Colab.
-
 ## Projects
 
 ### 1. Text Preprocessing and Word Cloud Visualization
