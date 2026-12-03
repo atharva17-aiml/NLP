@@ -49,8 +49,6 @@ nlp-text-analysis-projects/
 
 Both notebooks currently use small sample datasets embedded directly in the code. No external dataset file is required.
 
-For more meaningful analysis, replace the sample reviews or headlines with a larger real-world dataset.
-
 ## Learning outcomes
 
 - Understand basic text cleaning and tokenization.
